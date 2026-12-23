@@ -1,5 +1,19 @@
 [
     {
+        "id": 14,
+        "period_id": 14,
+        "batch_no": "YCCQPCH0000014",
+        "period_name": "第14期",
+        "draw_date": "2026-12-23",
+        "total_applied": 14852,
+        "quota_total": 4200,
+        "total_won": 4200,
+        "total_lost": 10652,
+        "win_rate": "28.28%",
+        "pdf_url": "https://ycnx.singlewindow.gd.cn/api/ycnx-approval/draw-lots-notarization/view-publicly-file/YCCQPCH0000014",
+        "updated_at": "2026-12-23 02:20:37"
+    },
+    {
         "id": 13,
         "period_id": 13,
         "batch_no": "YCCQPCH0000013",
